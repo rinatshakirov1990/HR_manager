@@ -1,0 +1,9 @@
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/HR_manager.dir
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/edit_cache.dir
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/rebuild_cache.dir
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/list_install_components.dir
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/install.dir
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/install/local.dir
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/install/strip.dir
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/HR_manager_autogen_timestamp_deps.dir
+/Users/rinatsakirov/Documents/Qtproject/HR_manager/build/cmake_clang-Debug/CMakeFiles/HR_manager_autogen.dir
