@@ -11,6 +11,10 @@ qt_add_executable(HR_manager
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    employee.h employee.cpp
+    department.h department.cpp
+    position.h position.cpp
+    hrmanager.h hrmanager.cpp
 )
 
 target_link_libraries(HR_manager
